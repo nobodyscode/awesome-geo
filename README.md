@@ -52,6 +52,7 @@ Platforms that measure and improve visibility in AI answers:
 - [GPT SEO Checker](https://answerrank.so/gpt-seo-checker) — scores whether AI recommends a site (0–100) with a live answer and an on-site readiness audit. No signup.
 - [GEO Rank Tracker](https://answerrank.so/tool/geo-rank-tracker) — keyword + domain report: rank inside the AI answer, competitors, cited sources, communities. One free deep-dive per domain.
 - [HubSpot AI Search Grader](https://www.hubspot.com/ai-search-grader) — brand visibility and sentiment in AI search.
+- [Agent Ready](https://makeagentready.tech/) — free website audit for AI crawler access, content structure and answerability.
 
 ## Standards & crawler docs
 
